@@ -1,0 +1,13 @@
+{
+  "name": "cet252-client",
+  "version": "1.0.0",
+  "description": "Student Management Client",
+  "scripts": {
+    "start": "http-server -p 8080",
+    "test": "npx testcafe chrome tests/"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1",
+    "testcafe": "^3.6.2"
+  }
+}
