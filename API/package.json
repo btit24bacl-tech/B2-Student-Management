@@ -1,0 +1,23 @@
+{
+  "name": "cet252-api",
+  "version": "1.0.0",
+  "description": "Student Management API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "build-docs": "apidoc -i routes/ -o ../APIDOC/",
+    "test": "mocha test/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "apidoc": "^1.2.0",
+    "chai": "^4.4.1",
+    "chai-http": "^4.4.0",
+    "mocha": "^10.4.0"
+  }
+}

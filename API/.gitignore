@@ -1,0 +1,4 @@
+node_modules
+*.db
+!students.db
+.env
